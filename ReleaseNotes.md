@@ -1,5 +1,22 @@
 ## 📝 Release Notes
 
+# 8.2.0
+(03 Dec 2026)
+- Added [Haxe](https://haxe.org/) language support (`except component classes`).
+- Added `check`command to inspect and print extension metadata directly from local files or remote URLs.
+
+Example:
+```bash
+fast check <file|url> [optional-args...]
+```
+- Automatically computes and writes the SHA-256 hash for built extension files.
+
+Example:
+🛡️ **SHA-256:** `d08fb416d8bbc8ee034efc68fbe1787d48d26d5175147ba51624d2863d71e264`
+- Optimized the internal task runner for noticeably quicker build times.
+- Deprecated `version` attribute from inside `@DesignerComponent` annotation.
+- Removed the `auto_version` attribute from `fast.yml`.
+
 # 8.1.1
 (12 Nov 2026)
 - Gradle Resolver has been updated to version `v8.14.7`.
