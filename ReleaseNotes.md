@@ -1,5 +1,19 @@
 ## 📝 Release Notes
 
+# 8.3.0
+(04 Dec 2026)
+- Added `add` command to create new component or helper enum into project. E.g: `fast add <component|helper> [optional-args...]`
+
+Example of adding component:
+```bash
+fast add component <ComponentName> [optional-args...]
+```
+
+Example of adding helper enum:
+```bash
+fast add helper <HelperName> [optional-args...]
+```
+
 # 8.2.0
 (03 Dec 2026)
 - Added [Haxe](https://haxe.org/) language support (`except component classes`).
