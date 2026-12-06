@@ -1,5 +1,11 @@
 ## 📝 Release Notes
 
+# 8.4.0
+(07 Dec 2026)
+- Added support for [Scala](https://www.scala-lang.org/) programming  language (excluding component classes).
+- Optimized the Xtend language compiler for faster performance.
+- Various minor optimizations and bug fixes.
+
 # 8.3.0
 (04 Dec 2026)
 - Added `add` command to create new component or helper enum into project. E.g: `fast add <component|helper> [optional-args...]`
