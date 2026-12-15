@@ -24,7 +24,7 @@ Explore the [wiki section](https://github.com/jewelshkjony/fast-cli/wiki) for co
 - [Xtend](https://eclipse.dev/Xtext/xtend/) Programming Language.
 - [Haxe](https://haxe.org/) Programming Language.
 - [Scala](https://www.scala-lang.org/) Programming Language.
-- Modern Java (9-25) syntax.
+- Modern Java (9-28) syntax.
 - [Attach AAR](https://github.com/mit-cml/appinventor-sources/pull/3555) Libraries.
 - Attach application-level assets.
 - Attach [Custom XML](https://github.com/mit-cml/appinventor-sources/pull/3292).
