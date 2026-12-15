@@ -1,5 +1,10 @@
 ## 📝 Release Notes
 
+# 8.5.0
+(14 Dec 2026)
+- Support Java 9-28 modern syntax.
+- Updated Gradle resolver to v8.14.9.
+
 # 8.4.0
 (07 Dec 2026)
 - Added support for [Scala](https://www.scala-lang.org/) programming  language (excluding component classes).
